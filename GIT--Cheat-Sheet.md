@@ -70,3 +70,31 @@ $ git log --since=2.weeks
 - **Another really helpful filter is the -S option which takes a string and only shows the commits that introduced a change to the code that added or removed that string. For instance, if you wanted to find the last commit that added or removed a reference to a specific function,**
 
 $ git log -Sfunction_name
+
+- **This command takes your staging area and uses it for the commit. If you’ve made no changes since your last commit (for instance, you run this command immediately after your previous commit), then your snapshot will look exactly the same, and all you’ll change is your commit message. The same commit-message editor fires up, but it already contains the message of your previous commit. You can edit the message the same as always, but it overwrites your previous commit.**
+
+$ git commit -m 'initial commit'
+$ git add forgotten_file
+$ git commit --amend
+
+- **Unstaging a Staged File**
+$ git reset HEAD CONTRIBUTING.md
+
+- **Unmodifying a Modified File**
+$ git checkout -- CONTRIBUTING.md
+
+$ git clone https://github.com/schacon/ticgit
+$ git remote -v
+
+
+- **Switching Branches**
+$ git checkout testing
+$ git checkout master
+$ git checkout -b iss53 – This is a short hand for ‘git branch iss53’ + ‘git checkout iss53’
+
+- **Deleting a branch.**
+git branch -d hotfix
+
+- **The log command that showsyou where the branch pointers are pointing.**
+git log --oneline –decorate
+git log --oneline --decorate --graph --all

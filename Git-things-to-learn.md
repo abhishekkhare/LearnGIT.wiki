@@ -1,0 +1,38 @@
+- git init
+- git clone
+- git checkout <branch name>
+- git pull
+- git lol
+- git fetch
+- git fetch -p
+- git branch -D <branch name>
+- git status
+- git stash
+- git stash pop
+- git lola
+- git merge 
+- git merge <branch name>
+- git merge master
+- git show
+- git push
+- git push -f
+- git diff
+- git commit
+- git commit --amend 
+- git commit --amend --reset
+- git commit -m "<message>"
+- git commit -a -m "<message>"
+- git branch
+- git branch "<branch name>"
+- git checkout -b "<branch name>"
+- git add -A
+- git add -u
+- git add -a
+- git reset --hard master
+- git rebase master
+- git rebase --continue
+- git rebase --skip
+- git rebase origin/master
+- git rebase -i origin/master
+- git rebase -i master
+
